@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+
+# Dados sensíveis / pessoais
+browser_profile/
+data/
+Modelfile
+*.log
+.env
+PROMPT_INDEED_BOT.md
